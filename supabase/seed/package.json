@@ -1,0 +1,18 @@
+{
+  "name": "marawadekar-seed",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build-assets": "python -I tools/build_seed.py",
+    "seed": "tsx seed-remote.ts",
+    "test:rls": "tsx rls-test.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "@types/node": "^22.10.0"
+  }
+}
